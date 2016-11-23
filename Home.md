@@ -6,4 +6,4 @@
 
 16 Leheküljele on lisatud piisavas mahus näidissisu ning ei ole üleliigseid komponente.
 
-
+Saidile on lisatud Google Analytics.
