@@ -10,3 +10,6 @@
 Saidile on lisatud Google Analytics.
 
 Saidil on töötav otsing.
+
+Galerii - envira gallery
+
