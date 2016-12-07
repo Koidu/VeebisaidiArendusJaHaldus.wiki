@@ -13,5 +13,7 @@ Saidile on lisatud Google Analytics.
 
 Saidil on töötav otsing.
 
+Kohanduvad pildid: https://wordpress.org/plugins/ricg-responsive-images/
+
 Galerii - envira gallery
 
