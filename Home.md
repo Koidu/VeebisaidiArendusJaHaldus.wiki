@@ -8,6 +8,8 @@
 
 10 Saidil on korralikud Not Found 404 ja Site Down 500 lehed. [Näide.](https://koidu.me/sedalehtepoleolemas)
 
+12 Saidil on olemas XML Sitemap. [Tõestus](https://koidu.me/index.php?xml_sitemap=params=)
+
 
 
 16 Leheküljele on paigaldatud faviconid. Kasutasime realfavicongenerator.net
