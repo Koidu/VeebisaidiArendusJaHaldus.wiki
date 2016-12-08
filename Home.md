@@ -23,3 +23,5 @@ Kohanduvad pildid: https://wordpress.org/plugins/ricg-responsive-images/
 
 Galerii - envira gallery
 
+Post Type: https://wordpress.org/plugins/calc-read-time/
+
