@@ -12,6 +12,7 @@
 
 
 15 Saidil on varundamine väljaspool serverit. Backup salvetatakse DropBoxi. Kasutasime [seda](http://www.wpbeginner.com/plugins/how-to-create-a-complete-wordpress-backup-for-free-with-backwpup/) juhendit.
+
 16 Leheküljele on paigaldatud faviconid. Kasutasime realfavicongenerator.net
 
 Saidile on lisatud Google Analytics.
